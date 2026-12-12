@@ -1,0 +1,94 @@
+
+/* Grundinställningar för hela sidan */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sidans bakgrund och grundläggande text */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17172f, #30204f);
+    color: white;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Behållaren som håller allt innehåll */
+.container {
+    width: 90%;
+    max-width: 550px;
+    text-align: center;
+}
+
+/* Huvudrubriken */
+h1 {
+    font-size: 42px;
+    color: #ffd166;
+    margin-bottom: 15px;
+}
+
+/* Välkomsttexten */
+.welcome-text {
+    color: #d6d3e8;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Kortet som visar skämtet */
+.joke-card {
+    background-color: #ffffff;
+    color: #292344;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    min-height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Skämtets fråga */
+#joke-question {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Skämtets svar */
+#joke-answer {
+    font-size: 17px;
+    color: #7654a8;
+}
+
+/* Knappen */
+button {
+    background-color: #ffd166;
+    color: #292344;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 15px 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* Effekt när muspekaren hålls över knappen */
+button:hover {
+    background-color: #ffbd45;
+}
